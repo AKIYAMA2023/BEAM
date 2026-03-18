@@ -14,4 +14,4 @@ Figure 7: Chasm New.py
 
 Figure 8 and S1: threshold analysis.py
 
-Figure 9 and S2: Stabilizer.py
+Figure 9 and S2: Network effect synergy.py
